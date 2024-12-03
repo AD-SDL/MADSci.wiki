@@ -1,4 +1,4 @@
-Rules to live by when developing for MADSci.
+Guidelines when developing for MADSci.
 
 # Managers and Clients
 
