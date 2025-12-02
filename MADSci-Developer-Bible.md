@@ -44,7 +44,7 @@ Components of the system that need configuration, such as Managers and Nodes, sh
 Use the following rules of thumb when considering how to store data or state across your lab:
 
 - If the data is ephemeral or frequently changed and doesn't need to be shared between different parts of the system, it can be stored in memory as a variable.
-- If the data is ephemeral or frequently changed and needs to be shared, consider using a caching database like Redis to allow distributed access to the data.
+- If the data is ephemeral or frequently changed and needs to be shared, consider using a caching database/key-value store like Redis to allow distributed access to the data.
 - If the data is ephemeral, doesn't need to be frequently changed or shared, and is large, consider using a temporary file.
 - If the data needs persistence, isn't changed frequently, and doesn't need to be shared, it can be stored in a file.
 - If the data needs persistence, isn't changed frequently, and needs to be shared, it should be stored in a relational database, such as PostgreSQL.
