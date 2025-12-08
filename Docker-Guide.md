@@ -45,3 +45,12 @@ There are also many great articles, blogs, tutorials, and cheatsheets covering t
 - [Docker Quickstart](https://docs.docker.com/get-started/)
 - [Docker Cheatsheet](https://dockerlabs.collabnix.com/docker/cheatsheet/)
 - [Docker Compose Quickstart](https://docs.docker.com/compose/gettingstarted/)
+
+We make use of the following concepts and capabilities of Docker (Compose), and recommend at least a basic familiarity with each:
+
+- Containers
+- Images
+- Dockerfiles
+- Compose Files
+- Environment Variables and `.env` Files
+- Volumes
