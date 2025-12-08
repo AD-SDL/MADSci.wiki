@@ -23,11 +23,11 @@ Guidelines when developing for MADSci.
 
 # Configuration
 
-Components of the system that need configuration, such as Managers and Nodes, should support the following:
+- Components of the system that need configuration, such as Managers and Nodes, should support common configuration values being set without the need for source code changes.
+- Where possible, we recommend leveraging [Pydantic Settings](https://docs.pydantic.dev/latest/concepts/pydantic_settings/), which supports command line arguments, environment variables, secrets files, and various settings files out of the box
+- Eventually, configuration should also be supported via the component's API, to allow flexible configuration at runtime.
+- For cli tools, we recommend leveraging [click](https://click.palletsprojects.com/en/stable/)
 
-- A Config section in their Definition File that allows the user/maintainer to define configuration parameters, their default value if any, whether or not they're required, and whether they can be set after startup.
-- CLI arguments to set the values of configuration parameters at runtime.
-- Setting configuration values via their client, with a `set_config` method.
 
 # Paths
 
@@ -47,5 +47,5 @@ Use the following rules of thumb when considering how to store data or state acr
 - If the data is ephemeral or frequently changed and needs to be shared, consider using a caching database/key-value store like Redis to allow distributed access to the data.
 - If the data is ephemeral, doesn't need to be frequently changed or shared, and is large, consider using a temporary file.
 - If the data needs persistence, isn't changed frequently, and doesn't need to be shared, it can be stored in a file.
-- If the data needs persistence, isn't changed frequently, and needs to be shared, it should be stored in a relational database, such as PostgreSQL.
-- If the data needs persistence, isn't changed frequently, needs to be shared, and is large, consider using object/cloud storage like Globus Transfer or S3.
+- If the data needs persistence, isn't changed frequently, and needs to be shared, it should be stored in a database, such as PostgreSQL or MongoDB.
+- If the data needs persistence, isn't changed frequently, needs to be shared, and is large, consider using object/cloud storage like Globus Transfer or S3/MinIO.
