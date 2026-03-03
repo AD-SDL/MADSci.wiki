@@ -13,7 +13,7 @@ Before anything else, you should schedule downtime for the lab.
 
 ## Backups
 
-Before anything else, you'll want to ensure you have a backup of your lab data, including both files and databases. Even if you have regular/scheduled backups, it's still a good idea to capture a pre-upgrade backup. We highly recommend a 3-2-1 strategy for backups: have at least 3 different copies, on at least 2 different machines, with 1 copy kept offsite
+Next, you'll want to ensure you have a backup of your lab data, including both files and databases. Even if you have regular/scheduled backups, it's still a good idea to capture a pre-upgrade backup. We highly recommend a 3-2-1 strategy for backups: have at least 3 different copies, on at least 2 different machines, with 1 copy kept offsite
 
 To backup your data:
 
