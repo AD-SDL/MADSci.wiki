@@ -18,6 +18,10 @@ After installing WSL and either Rancher Desktop or Docker Desktop, you will need
 
 If using Rancher Desktop, make sure you select the `dockerd (moby)` container engine during install or in the preferences.
 
+For [Docker Desktop](https://docs.docker.com/install/), please ensure you have the following set:
+
+- Under `Settings -> Resources -> Network`, set "Enable Host Networking"
+
 #### MacOS
 
 We recommend using [Rancher Desktop](https://rancherdesktop.io/) to run Docker. This is the current solution for developers using Mac on our own team, and therefore the best tested solution. Alternatively, [Docker Desktop](https://docs.docker.com/install/) is also an option (depending on licensing; not on ANL computers).
